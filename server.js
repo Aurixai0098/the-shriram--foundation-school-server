@@ -20,10 +20,10 @@ app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
 
 // Routes
-app.use('/api/auth', authRoutes);
-app.use('/api/admin-forms', adminFormRoutes);
-app.use('/api/contacts', contactRoutes);
-app.use('/api/images', imageRoutes);
+app.use('/api/auth/shrirama', authRoutes);
+app.use('/api/admin-forms/shrirama', adminFormRoutes);
+app.use('/api/contacts/shrirama', contactRoutes);
+app.use('/api/images/shrirama', imageRoutes);
 
 // Error handling middleware
 app.use((err, req, res, next) => {
